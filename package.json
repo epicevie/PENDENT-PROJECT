@@ -1,0 +1,22 @@
+{
+  "name": "pendent-project",
+  "version": "1.0.0",
+  "description": "Audio watcher: detects new recordings, transcribes via Whisper, analyses with GPT, returns color-coded notification.",
+  "main": "audio_watcher.js",
+  "scripts": {
+    "start": "node audio_watcher.js",
+    "watch": "node audio_watcher.js"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.0",
+    "node-fetch": "^2.7.0",
+    "openai": "^4.52.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
