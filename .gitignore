@@ -1,0 +1,11 @@
+node_modules/
+.env
+AUDIO/*.mp3
+AUDIO/*.mp4
+AUDIO/*.m4a
+AUDIO/*.wav
+AUDIO/*.webm
+AUDIO/*.ogg
+AUDIO/*.flac
+audio_processed/
+*.log
